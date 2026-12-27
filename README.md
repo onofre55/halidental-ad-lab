@@ -91,6 +91,6 @@ I also gave GRP-AllStaff access to Billing by mistake, which would have let the 
 
 ---
 
-Javier Onofre · [Portfolio](https://javier-onofre.netlify.app/) · [LinkedIn](https://linkedin.com/in/javier-onofre-931aab2a8/)
+Adrian Onofre · [Portfolio](https://javier-onofre.netlify.app/) · [LinkedIn](https://linkedin.com/in/javier-onofre-931aab2a8/)
 
 All names and accounts in this lab are made up.
